@@ -1,0 +1,8 @@
+{
+ "name": "residual_add_8x16",
+ "input_order": [
+  1,
+  0
+ ],
+ "torch": "2.7.1+cpu"
+}

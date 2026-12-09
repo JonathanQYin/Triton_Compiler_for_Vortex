@@ -1,0 +1,81 @@
+{
+ "phase": "L3_SMOKE",
+ "timeout_seconds": 1800,
+ "cases": [
+  {
+   "case_id": "gemm_64",
+   "implementation": "native_wgmma_dxa",
+   "label": "smoke",
+   "arguments": []
+  },
+  {
+   "case_id": "gemm_64",
+   "implementation": "native_wgmma_dxa_k64",
+   "label": "smoke",
+   "arguments": []
+  },
+  {
+   "case_id": "attention_s64_d64",
+   "implementation": "native_unfused_tcu_fastexp",
+   "label": "smoke",
+   "arguments": []
+  },
+  {
+   "case_id": "attention_s64_d64",
+   "implementation": "native_unfused_tcu_fastmath",
+   "label": "smoke",
+   "arguments": []
+  },
+  {
+   "case_id": "gemm_64",
+   "implementation": "triton_t2",
+   "label": "smoke",
+   "shape": {
+    "M": 64,
+    "N": 64,
+    "K": 64
+   },
+   "arguments": [
+    "--attention-bn",
+    "8",
+    "--attention-bo",
+    "0",
+    "--attention-layout",
+    "legacy",
+    "--direct-dot-a",
+    "--gemm-bk",
+    "64",
+    "--promote-launch-args",
+    "--reuse-local-buffers",
+    "--wgmma-nrc",
+    "8",
+    "--reuse-pointwise-state",
+    "--inline-fp16-casts",
+    "--specialize-exp-range"
+   ],
+   "tuning": {
+    "attention_bn": 8,
+    "attention_bo": 0,
+    "attention_layout": "legacy",
+    "direct_b_loads": false,
+    "direct_b_views": false,
+    "direct_dot_a": true,
+    "gemm_bk": 64,
+    "inline_fp16_casts": true,
+    "pack_dot_b": false,
+    "paired_b_loads": false,
+    "paired_fp16_loads": false,
+    "pipeline_first_load_only": false,
+    "promote_launch_args": true,
+    "relax_readonly_sync": false,
+    "repack_kmajor_b": false,
+    "reuse_local_buffers": true,
+    "reuse_pointwise_state": true,
+    "specialize_exp_range": true,
+    "stream_outer_a": false,
+    "wgmma_nrc": 8
+   },
+   "profile_run_id": "gemm_256_20261113T023714448386Z_4e533061"
+  }
+ ]
+}

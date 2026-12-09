@@ -1,0 +1,50 @@
+{
+  "vortex": {
+    "repository": "https://github.com/vortexgpgpu/vortex.git",
+    "commit": "942e381aadd9660128470dc5c0d18ad27d7e0a4b",
+    "version": "3.0",
+    "toolchain_release": "v3.0.1"
+  },
+  "triton": {
+    "repository": "https://github.com/triton-lang/triton.git",
+    "commit": "d654e0f2d91f07496454e0fcbec2a9b97df37d47",
+    "tag": "v3.3.1",
+    "llvm_commit": "a66376b0dc3b2ea8a84fda26faca287980986f78",
+    "llvm_major": 21
+  },
+  "vortex_toolchain": {
+    "llvm_version": "20.1.8",
+    "llvm_commit": "a81a5957f4060a2474ac372ff9eb98a64491aa0f"
+  },
+  "submodules": {
+    "cocogfx": "b1befdb36df8af7ac9e2c96acaf81957aab5d107",
+    "cvfpu": "79e453139072df42c9ec8f697132ba485d74e23d",
+    "hardfloat": "aaf5736dffa521603b681fd5853760c671446c85",
+    "ramulator": "e62c84a6f0e06566ba6e182d308434b4532068a5",
+    "softfloat": "b51ef8f3201669b2288104c28546fc72532a1ea4"
+  },
+  "ramulator_dependencies": {
+    "argparse": "997da9255618311d1fcb0135ce86022729d1f1cb",
+    "spdlog": "ad0e89cbfb4d0c1ce4d097e134eb7be67baebb36",
+    "yaml-cpp": "0579ae3d976091d7d664aa9d2527e0d0cff25763"
+  },
+  "target": {
+    "xlen": 32,
+    "triple": "riscv32-unknown-elf",
+    "abi": "ilp32f",
+    "features": [
+      "+xvortex",
+      "+zicond"
+    ],
+    "simulator": "simx_timed"
+  },
+  "host_tools": {
+    "system_gcc": "11.4.0",
+    "python": "3.10.10",
+    "cmake": "3.26.3",
+    "boost": "1.82.0",
+    "libpng": "1.6.39",
+    "triton_wheel": "3.3.1",
+    "numpy": "2.2.6"
+  }
+}

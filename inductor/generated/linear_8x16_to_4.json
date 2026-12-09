@@ -1,0 +1,9 @@
+{
+ "name": "linear_8x16_to_4",
+ "input_order": [
+  2,
+  1,
+  0
+ ],
+ "torch": "2.7.1+cpu"
+}

@@ -1,0 +1,24 @@
+# Created by setup.sh: pinned upstream sources, Python environments, builds.
+/external/
+/.venv/
+/.cache/
+/build/
+
+# Written by runs: records, logs and per-launch artifacts (they hold absolute paths).
+/experiments/local/
+/inductor/results/runs/
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.o
+*.so
+*.a
+.DS_Store
+.idea/
+.vscode/
+*.swp
+.env
+.env.*
+*.pem
+*.key

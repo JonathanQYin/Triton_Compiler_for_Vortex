@@ -1,0 +1,136 @@
+{
+  "dtype": "fp16_accfp32",
+  "layout": "BHSD",
+  "seeds": [
+    0,
+    1
+  ],
+  "patterns": [
+    "random",
+    "zeros",
+    "structured",
+    "constant"
+  ],
+  "cases": [
+    {
+      "id": "attention_s64_d64",
+      "workload": "attention",
+      "shape": {
+        "B": 1,
+        "H": 8,
+        "S": 64,
+        "D": 64,
+        "causal": true
+      },
+      "primary": true
+    },
+    {
+      "id": "attention_s64_d128",
+      "workload": "attention",
+      "shape": {
+        "B": 1,
+        "H": 8,
+        "S": 64,
+        "D": 128,
+        "causal": true
+      },
+      "primary": true
+    },
+    {
+      "id": "attention_s128_d64",
+      "workload": "attention",
+      "shape": {
+        "B": 1,
+        "H": 8,
+        "S": 128,
+        "D": 64,
+        "causal": true
+      },
+      "primary": true
+    },
+    {
+      "id": "attention_s128_d128",
+      "workload": "attention",
+      "shape": {
+        "B": 1,
+        "H": 8,
+        "S": 128,
+        "D": 128,
+        "causal": true
+      },
+      "primary": true
+    },
+    {
+      "id": "attention_s256_d64",
+      "workload": "attention",
+      "shape": {
+        "B": 1,
+        "H": 8,
+        "S": 256,
+        "D": 64,
+        "causal": true
+      },
+      "primary": true
+    },
+    {
+      "id": "attention_s256_d128",
+      "workload": "attention",
+      "shape": {
+        "B": 1,
+        "H": 8,
+        "S": 256,
+        "D": 128,
+        "causal": true
+      },
+      "primary": true
+    },
+    {
+      "id": "attention_s512_d64",
+      "workload": "attention",
+      "shape": {
+        "B": 1,
+        "H": 8,
+        "S": 512,
+        "D": 64,
+        "causal": true
+      },
+      "primary": true
+    },
+    {
+      "id": "attention_s512_d128",
+      "workload": "attention",
+      "shape": {
+        "B": 1,
+        "H": 8,
+        "S": 512,
+        "D": 128,
+        "causal": true
+      },
+      "primary": true
+    },
+    {
+      "id": "attention_s1024_d64",
+      "workload": "attention",
+      "shape": {
+        "B": 1,
+        "H": 8,
+        "S": 1024,
+        "D": 64,
+        "causal": true
+      },
+      "primary": true
+    },
+    {
+      "id": "attention_s1024_d128",
+      "workload": "attention",
+      "shape": {
+        "B": 1,
+        "H": 8,
+        "S": 1024,
+        "D": 128,
+        "causal": true
+      },
+      "primary": true
+    }
+  ]
+}

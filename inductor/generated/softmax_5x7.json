@@ -1,0 +1,7 @@
+{
+ "name": "softmax_5x7",
+ "input_order": [
+  0
+ ],
+ "torch": "2.7.1+cpu"
+}

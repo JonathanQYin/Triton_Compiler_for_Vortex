@@ -1,0 +1,8 @@
+{
+ "name": "mse_8x16",
+ "input_order": [
+  0,
+  1
+ ],
+ "torch": "2.7.1+cpu"
+}

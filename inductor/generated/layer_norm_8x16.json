@@ -1,0 +1,9 @@
+{
+ "name": "layer_norm_8x16",
+ "input_order": [
+  2,
+  1,
+  0
+ ],
+ "torch": "2.7.1+cpu"
+}

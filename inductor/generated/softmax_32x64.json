@@ -1,0 +1,7 @@
+{
+ "name": "softmax_32x64",
+ "input_order": [
+  0
+ ],
+ "torch": "2.7.1+cpu"
+}

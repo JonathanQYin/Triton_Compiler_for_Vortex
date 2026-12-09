@@ -1,0 +1,98 @@
+{
+  "dtype": "fp16_accfp32",
+  "layout": "row_major",
+  "seeds": [
+    0,
+    1
+  ],
+  "patterns": [
+    "random",
+    "zeros",
+    "structured",
+    "constant"
+  ],
+  "cases": [
+    {
+      "id": "gemm_64",
+      "workload": "gemm",
+      "shape": {
+        "M": 64,
+        "N": 64,
+        "K": 64
+      },
+      "primary": true
+    },
+    {
+      "id": "gemm_128",
+      "workload": "gemm",
+      "shape": {
+        "M": 128,
+        "N": 128,
+        "K": 128
+      },
+      "primary": true
+    },
+    {
+      "id": "gemm_256",
+      "workload": "gemm",
+      "shape": {
+        "M": 256,
+        "N": 256,
+        "K": 256
+      },
+      "primary": true
+    },
+    {
+      "id": "gemm_512",
+      "workload": "gemm",
+      "shape": {
+        "M": 512,
+        "N": 512,
+        "K": 512
+      },
+      "primary": true
+    },
+    {
+      "id": "gemm_1024",
+      "workload": "gemm",
+      "shape": {
+        "M": 1024,
+        "N": 1024,
+        "K": 1024
+      },
+      "primary": true
+    },
+    {
+      "id": "gemm_2048",
+      "workload": "gemm",
+      "shape": {
+        "M": 2048,
+        "N": 2048,
+        "K": 2048
+      },
+      "primary": true,
+      "retired": true,
+      "scope_note": "Historical P0-P6 case; excluded from new default sweeps at user request."
+    },
+    {
+      "id": "gemm_rect_aligned",
+      "workload": "gemm",
+      "shape": {
+        "M": 64,
+        "N": 96,
+        "K": 32
+      },
+      "primary": false
+    },
+    {
+      "id": "gemm_rect_masked",
+      "workload": "gemm",
+      "shape": {
+        "M": 37,
+        "N": 53,
+        "K": 29
+      },
+      "primary": false
+    }
+  ]
+}
