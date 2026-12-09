@@ -22,3 +22,23 @@ __pycache__/
 .env.*
 *.pem
 *.key
+
+# Only what the project needs to build and run belongs here. Agent
+# instructions, write-ups and the material prepared for them stay local:
+# reports, papers, slides, notes and the figures made for them.
+AGENTS.md
+CLAUDE.md
+/.claude/
+.ipynb_checkpoints/
+*.pptx
+*.docx
+*.pdf
+*.tex
+/doc/
+/docs/
+/reports/
+/paper/
+/slides/
+/figures/
+/notes/
+/project_documents/
